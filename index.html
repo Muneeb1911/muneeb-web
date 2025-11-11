@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muneeb Aslam</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <style>
+    body { background:#0f0f0f; color:white; font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+    .glass { background: rgba(255,255,255,0.05); backdrop-filter: blur(10px); }
+    .btn-custom { background:white; color:black; border:none; }
+    .btn-custom:hover { background:transparent; color:white; border:1px solid white; }
+    a { color:white; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .section { padding: 60px 15px; }
+    .typing { border-right: .15em solid white; white-space: nowrap; overflow: hidden; animation: blink 0.7s steps(1) infinite; }
+    @keyframes blink { 50% { border-color: transparent; } }
+    .project-card:hover { transform: scale(1.05); transition: transform 0.3s; }
+    .social-icon:hover { color: #0d6efd; transition: color 0.3s; }
+
+    @media (max-width: 768px) {
+      .section { padding: 40px 10px; }
+      .btn { width: 100%; text-align: center; margin-bottom: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-md navbar-dark fixed-top glass py-2 px-3">
+    <a class="navbar-brand fw-bold" style="font-size: 30px;padding-left: 20px;" href="#">Muneeb Aslam</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto" style="font-size: 20px;">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="d-flex align-items-center justify-content-center text-center section" style="margin-top: 100px;">
+    <div class="glass p-4 rounded-3 shadow-lg" data-aos="fade-up">
+      <h1 class="display-5 fw-bold mb-3">
+        Hi, I’m Muneeb <span class="typing" id="typed-text"></span>
+      </h1>
+      <p class="text-white-50 mb-3">I build modern, responsive, and interactive web interfaces using React and Bootstrap.</p>
+      <div class="mb-3">
+        <a href="#projects" class="btn btn-custom me-2 mb-2">View Projects</a>
+        <a href="#contact" class="btn btn-outline-light mb-2">Contact Me</a>
+      </div>
+     <div class="d-flex justify-content-center gap-4 fs-3">
+  <!-- WhatsApp -->
+  <a href="https://wa.me/03300001911" target="_blank" class="text-white social-icon" title="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Instagram -->
+  <a href="https://instagram.com/m_u_n_e.e.b" target="_blank" class="text-white social-icon" title="Instagram">
+    <i class="fab fa-instagram"></i>
+  </a>
+
+  <!-- Email -->
+  <a href="mailto:muneeb.aslam1911@gmail.com" class="text-white social-icon" title="Email">
+    <i class="fas fa-envelope"></i>
+  </a>
+
+  <!-- GitHub -->
+  <a href="Muneeb1911" class="text-white social-icon" title="GitHub">
+    <i class="fab fa-github"></i>
+  </a>
+</div>
+
+<style>
+  .social-icon {
+    transition: transform 0.3s, color 0.3s;
+  }
+  .social-icon:hover {
+    color: #00ffcc; /* Neon accent color */
+    transform: scale(1.2);
+  }
+</style>
+
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container glass p-4 rounded-3" data-aos="fade-up">
+      <h2 class="fw-bold mb-3">About Me</h2>
+      <p class="text-white-50">I’m Muneeb, a frontend developer passionate about creating clean, modern, and interactive web applications using React and Bootstrap.</p>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+ <section id="projects" class="section">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4" data-aos="fade-up">Projects</h2>
+    <div class="row g-3">
+      <!-- Project 1 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="glass p-3 rounded-3 shadow-lg project-card" data-aos="zoom-in">
+          <img src="/ChatGPT Image Nov 6, 2025, 10_10_29 PM.png" alt="Landing Page" class="img-fluid rounded mb-3">
+          <h5>Landing Page</h5>
+          <p class="text-white-50">Modern SaaS landing page with responsive design and animations.</p>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="glass p-3 rounded-3 shadow-lg project-card" data-aos="zoom-in" data-aos-delay="100">
+          <img src="/ChatGPT Image Nov 6, 2025, 10_32_01 PM.png" alt="Dashboard" class="img-fluid rounded mb-3">
+          <h5>Dashboard</h5>
+          <p class="text-white-50">Interactive admin dashboard with charts and filters.</p>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="glass p-3 rounded-3 shadow-lg project-card" data-aos="zoom-in" data-aos-delay="200">
+          <img src="/ChatGPT Image Nov 6, 2025, 10_38_13 PM.png" alt="Component Library" class="img-fluid rounded mb-3">
+          <h5>Component Library</h5>
+          <p class="text-white-50">Reusable UI components with micro-interactions.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+  <div class="container glass p-4 rounded-3" data-aos="fade-up">
+    <h2 class="fw-bold mb-4 text-center fs-2">Skills & Tools</h2>
+    <div class="d-flex flex-wrap gap-3 justify-content-center">
+      <!-- HTML -->
+      <div class="badge bg-light text-dark d-flex align-items-center gap-3 p-3 fs-5">
+        <i class="fab fa-html5 fs-3"></i> HTML
+      </div>
+
+      <!-- CSS -->
+      <div class="badge bg-light text-dark d-flex align-items-center gap-3 p-3 fs-5">
+        <i class="fab fa-css3-alt fs-3"></i> CSS
+      </div>
+
+      <!-- JavaScript -->
+      <div class="badge bg-light text-dark d-flex align-items-center gap-3 p-3 fs-5">
+        <i class="fab fa-js fs-3"></i> JavaScript
+      </div>
+      <!-- Bootstrap -->
+      <div class="badge bg-light text-dark d-flex align-items-center gap-3 p-3 fs-5">
+        <i class="fab fa-bootstrap fs-3"></i> Bootstrap
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container glass p-3 rounded-3" data-aos="fade-up">
+      <h2 class="fw-bold mb-3">Contact Me</h2>
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <p><i class="fab fa-whatsapp me-2"></i> <a href="https://wa.me/03300001911">03300001911</a></p>
+          <p><i class="fab fa-instagram me-2"></i> <a href="https://instagram.com/m_u_n_e.e.b">@m_u_n_e.e.b</a></p>
+          <p><i class="fas fa-envelope me-2"></i> <a href="mailto:muneeb.aslam1911@gmail.com">muneeb.aslam1911@gmail.com</a></p>
+        </div>
+        <div class="col-md-6">
+          <form>
+            <input type="text" class="form-control mb-2" placeholder="Your Name"/>
+            <input type="email" class="form-control mb-2" placeholder="Email"/>
+            <textarea class="form-control mb-2" rows="4" placeholder="Message"></textarea>
+            <button type="submit" class="btn btn-custom me-2 mb-2">Send</button>
+            <button type="reset" class="btn btn-outline-light mb-2">Reset</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center text-white-50 py-3">
+    Built by Muneeb • © <span id="year"></span>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+
+    // Typing effect
+    const fullText = "Frontend Developer";
+    let index = 0;
+    function type() {
+      if (index <= fullText.length) {
+        document.getElementById("typed-text").innerText = fullText.slice(0, index);
+        index++;
+        setTimeout(type, 150);
+      }
+    }
+    type();
+
+    document.getElementById('year').innerText = new Date().getFullYear();
+  </script>
+</body>
+</html>
